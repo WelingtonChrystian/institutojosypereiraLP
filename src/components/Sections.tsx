@@ -2,6 +2,7 @@ import { ctaFinal, faq, garantia, imagine, nav, numeros, paraQuem, pilares, quem
 import { INSTAGRAM_URL, YOUTUBE_URL, whatsappLink } from '../config'
 import { AmbientVideo } from './AmbientVideo'
 import { ArrowIcon, ClockIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
+import { TestimonialCarousel } from './TestimonialCarousel'
 import { Ticker } from './Ticker'
 import { VideoCard } from './VideoCard'
 
@@ -163,9 +164,9 @@ export function Resultados() {
           <p className="lead" data-rise="50">{resultados.lead}</p>
         </div>
         <div className="results">
-          <div className="results__list">
+          <div className="results__list" data-rise="50" data-stagger>
             {resultados.items.map((r, i) => (
-              <article className="result" key={i} data-fade data-delay={i * 0.1}>
+              <article className="result" key={i}>
                 <div className="result__side">
                   <span>Antes</span>
                   <p className="result__before">{r.before}</p>
@@ -177,11 +178,11 @@ export function Resultados() {
                 </div>
               </article>
             ))}
-            <p className="results__note">{resultados.note}</p>
           </div>
-          <div data-fade data-delay="0.2">
-            <VideoCard {...resultados.video} />
+          <div data-fade>
+            <TestimonialCarousel items={resultados.depoimentos} />
           </div>
+          <p className="results__note">{resultados.note}</p>
         </div>
       </div>
     </section>

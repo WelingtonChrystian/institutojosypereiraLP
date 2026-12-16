@@ -121,7 +121,11 @@ export const resultados = {
     { before: 'Sessão', after: '+40%', label: 'de aumento no valor da sessão' },
   ],
   note: 'Os resultados são individuais e variam de acordo com a aplicação do método, a dedicação e a realidade de cada profissional.',
-  video: { src: '/video/depoimentos.mp4', poster: '/img/poster-depoimentos.jpg', label: 'Depoimentos de alunas e alunos' },
+  depoimentos: [
+    { src: '/video/depoimento-1.mp4', poster: '/img/poster-depoimento-1.jpg', label: 'Aluna conta o que mudou na agenda e nos resultados' },
+    { src: '/video/depoimento-2.mp4', poster: '/img/poster-depoimento-2.jpg', label: 'Aluna fala sobre o novo valor da sessão' },
+    { src: '/video/depoimento-3.mp4', poster: '/img/poster-depoimento-3.jpg', label: 'Aluno conta como aumentou o valor do atendimento' },
+  ],
 }
 
 export const quemSou = {
