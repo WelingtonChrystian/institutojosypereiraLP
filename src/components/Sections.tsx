@@ -2,7 +2,7 @@ import { ctaFinal, faq, garantia, imagine, nav, numeros, paraQuem, pilares, quem
 import { INSTAGRAM_URL, YOUTUBE_URL, whatsappLink } from '../config'
 import { AmbientVideo } from './AmbientVideo'
 import { BackgroundVideo } from './BackgroundVideo'
-import { ArrowIcon, ClockIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
+import { ArrowIcon, CapIcon, ClockIcon, PlusIcon, ScaleIcon, StarIcon, TagIcon, WaveIcon, WavesIcon, WhatsIcon } from './Icons'
 import { TestimonialCarousel } from './TestimonialCarousel'
 import { Ticker } from './Ticker'
 import { VideoCard } from './VideoCard'
@@ -31,6 +31,7 @@ export function Nav() {
 }
 
 const cardIcons = [ClockIcon, WaveIcon, StarIcon, TagIcon]
+const pillarIcons = [CapIcon, WavesIcon, ScaleIcon]
 
 export function ParaQuem() {
   return (
@@ -132,9 +133,11 @@ export function Pilares() {
         </div>
         <div className="pillars">
           <div className="pillar-list">
-            {pilares.items.map((p) => (
+            {pilares.items.map((p, i) => {
+              const Icon = pillarIcons[i]
+              return (
               <article className="pillar" key={p.n} data-rise="20">
-                <span className="pillar__n" aria-hidden="true">{p.n}</span>
+                <span className="pillar__icon" aria-hidden="true"><Icon /></span>
                 <div>
                   <h3 className="h3">{p.title}</h3>
                   {p.paragraphs.map((t) => (
@@ -143,7 +146,8 @@ export function Pilares() {
                   {p.highlight && <p className="pillar__highlight">{p.highlight}</p>}
                 </div>
               </article>
-            ))}
+              )
+            })}
             <a className="btn btn--dark pillars__cta" href={whatsappLink()} target="_blank" rel="noopener" data-rise="20">
               <WhatsIcon /> {pilares.cta}
             </a>
