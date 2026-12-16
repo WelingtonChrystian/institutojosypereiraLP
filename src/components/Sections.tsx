@@ -2,7 +2,7 @@ import { ctaFinal, faq, garantia, imagine, nav, numeros, paraQuem, pilares, quem
 import { INSTAGRAM_URL, YOUTUBE_URL, whatsappLink } from '../config'
 import { AmbientVideo } from './AmbientVideo'
 import { BackgroundVideo } from './BackgroundVideo'
-import { ArrowIcon, CapIcon, ClockIcon, PlusIcon, ScaleIcon, StarIcon, TagIcon, WaveIcon, WavesIcon, WhatsIcon } from './Icons'
+import { ArrowIcon, CapIcon, ClockIcon, MassageIcon, MindHeartIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
 import { TestimonialCarousel } from './TestimonialCarousel'
 import { Ticker } from './Ticker'
 import { VideoCard } from './VideoCard'
@@ -31,7 +31,7 @@ export function Nav() {
 }
 
 const cardIcons = [ClockIcon, WaveIcon, StarIcon, TagIcon]
-const pillarIcons = [CapIcon, WavesIcon, ScaleIcon]
+const pillarIcons = [CapIcon, MassageIcon, MindHeartIcon]
 
 export function ParaQuem() {
   return (
@@ -304,6 +304,10 @@ export function Final() {
             <li><a href={whatsappLink()} target="_blank" rel="noopener">WhatsApp</a></li>
           </ul>
         </div>
+        <p className="footer__credit">
+          Ícones de <a href="https://www.flaticon.com/br/icones-gratis/massagem" target="_blank" rel="noopener" title="massagem ícones">massagem</a> e{' '}
+          <a href="https://www.flaticon.com/br/icones-gratis/inteligencia-emocional" target="_blank" rel="noopener" title="inteligencia emocional ícones">inteligência emocional</a> criados por Magnific - Flaticon
+        </p>
       </div>
     </footer>
   )
