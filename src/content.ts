@@ -44,6 +44,7 @@ export const paraQuem = {
 export const numeros = {
   tag: 'O método em números',
   title: 'Um método reconhecido internacionalmente.',
+  background: { src: '/video/fundo-massagem.mp4', poster: '/img/poster-fundo-massagem.jpg' },
   items: [
     { value: '11', suffix: '+', unit: 'países', label: 'Com profissionais aplicando o Método Detox Corpo e Mente.' },
     { value: '19', unit: 'anos', label: 'De experiência profissional na massoterapia.' },

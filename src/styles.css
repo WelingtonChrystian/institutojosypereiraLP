@@ -585,3 +585,20 @@ h1, h2, h3, h4, p { margin: 0; }
   .tcar__card { transition: none; }
 }
 #resultados { overflow-x: clip; }
+
+/* ---------- Vídeo de fundo (seção dos números) ---------- */
+.section--video { position: relative; overflow: hidden; isolation: isolate; }
+.section--video > .container { position: relative; z-index: 1; }
+.bg-video { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.bg-video video {
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 74%;
+  filter: blur(2px) saturate(0.95);
+  transform: scale(1.06);
+}
+.bg-video__shade {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, var(--teal-800) 0%, rgb(42 105 101 / 0) 22%, rgb(42 105 101 / 0) 85%, var(--teal-800) 100%),
+    rgb(29 76 73 / 0.78);
+}
+.section--video .number__label { color: var(--cream); }

@@ -1,6 +1,7 @@
 import { ctaFinal, faq, garantia, imagine, nav, numeros, paraQuem, pilares, quemSou, resultados } from '../content'
 import { INSTAGRAM_URL, YOUTUBE_URL, whatsappLink } from '../config'
 import { AmbientVideo } from './AmbientVideo'
+import { BackgroundVideo } from './BackgroundVideo'
 import { ArrowIcon, ClockIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
 import { TestimonialCarousel } from './TestimonialCarousel'
 import { Ticker } from './Ticker'
@@ -59,7 +60,8 @@ export function ParaQuem() {
 
 export function Numeros() {
   return (
-    <section className="section" id="metodo" aria-labelledby="numeros-title">
+    <section className="section section--video" id="metodo" aria-labelledby="numeros-title">
+      <BackgroundVideo src={numeros.background.src} poster={numeros.background.poster} />
       <div className="container">
         <div className="section-head">
           <h2 className="h2" id="numeros-title" data-split>{numeros.title}</h2>
