@@ -6,7 +6,10 @@ import { WhatsIcon } from './Icons'
 const LiquidCanvas = lazy(() => import('./LiquidCanvas'))
 
 function canUseLiquid() {
-  if (!window.matchMedia('(min-width: 1024px) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) return false
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false
+  // Aparelhos com pouca memória ficam só com a foto
+  const mem = (navigator as Navigator & { deviceMemory?: number }).deviceMemory
+  if (mem !== undefined && mem < 2) return false
   try {
     const c = document.createElement('canvas')
     const gl = c.getContext('webgl2') ?? c.getContext('webgl')
@@ -51,7 +54,7 @@ export function Hero() {
         </picture>
         {liquid && (
           <Suspense fallback={null}>
-            <LiquidCanvas src="/img/hero.webp" container={ref} />
+            <LiquidCanvas src={window.matchMedia('(max-width: 809.98px)').matches ? '/img/hero-mobile.webp' : '/img/hero.webp'} container={ref} />
           </Suspense>
         )}
       </div>

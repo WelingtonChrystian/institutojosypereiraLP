@@ -49,7 +49,9 @@ void main() {
 }
 `
 
-function Plane({ texture, pointer }: { texture: THREE.Texture; pointer: React.RefObject<{ x: number; y: number; active: number }> }) {
+type Pointer = { x: number; y: number; active: number; touching: boolean; auto: boolean }
+
+function Plane({ texture, pointer }: { texture: THREE.Texture; pointer: React.RefObject<Pointer> }) {
   const size = useThree((s) => s.size)
   const material = useMemo(() => {
     const img = texture.image as HTMLImageElement
@@ -77,7 +79,15 @@ function Plane({ texture, pointer }: { texture: THREE.Texture; pointer: React.Re
     const p = pointer.current
     u.uRes.value.set(size.width, size.height)
     u.uTime.value += delta
-    u.uMouse.value.lerp(target.set(p.x, p.y), 0.08)
+    // Celular e tablet não têm "passar o mouse": sem toque, a onda passeia devagar pela foto
+    if (p.auto && !p.touching) {
+      const t = u.uTime.value
+      target.set(0.5 + Math.sin(t * 0.35) * 0.28, 0.55 + Math.cos(t * 0.27) * 0.22)
+      u.uMouse.value.lerp(target, 0.02)
+      u.uStrength.value += (0.75 - u.uStrength.value) * 0.02
+      return
+    }
+    u.uMouse.value.lerp(target.set(p.x, p.y), p.touching ? 0.15 : 0.08)
     u.uStrength.value += (p.active - u.uStrength.value) * 0.05
   })
 
@@ -92,7 +102,7 @@ export default function LiquidCanvas({ src, container }: { src: string; containe
   const [texture, setTexture] = useState<THREE.Texture | null>(null)
   const [ready, setReady] = useState(false)
   const [visible, setVisible] = useState(true)
-  const pointer = useRef({ x: 0.5, y: 0.5, active: 0 })
+  const pointer = useRef<Pointer>({ x: 0.5, y: 0.5, active: 0, touching: false, auto: window.matchMedia('(pointer: coarse)').matches })
 
   useEffect(() => {
     let disposed = false
@@ -111,20 +121,46 @@ export default function LiquidCanvas({ src, container }: { src: string; containe
   useEffect(() => {
     const el = container.current
     if (!el) return
-    const move = (e: PointerEvent) => {
-      const r = el.getBoundingClientRect()
-      pointer.current.x = (e.clientX - r.left) / r.width
-      pointer.current.y = 1 - (e.clientY - r.top) / r.height
+    const media = (el.querySelector('.hero__media') as HTMLElement | null) ?? el
+    const setFrom = (x: number, y: number) => {
+      const r = media.getBoundingClientRect()
+      pointer.current.x = (x - r.left) / r.width
+      pointer.current.y = 1 - (y - r.top) / r.height
       pointer.current.active = 1
     }
-    const leave = () => { pointer.current.active = 0 }
+    const move = (e: PointerEvent) => {
+      if (e.pointerType === 'touch') return
+      setFrom(e.clientX, e.clientY)
+    }
+    const leave = (e: PointerEvent) => {
+      if (e.pointerType !== 'touch') pointer.current.active = 0
+    }
+    // Toque: a onda segue o dedo e volta a passear quando ele sai da tela
+    const touch = (e: TouchEvent) => {
+      const t = e.touches[0]
+      if (!t) return
+      pointer.current.touching = true
+      setFrom(t.clientX, t.clientY)
+    }
+    const touchEnd = () => {
+      pointer.current.touching = false
+      pointer.current.active = 0
+    }
     el.addEventListener('pointermove', move)
     el.addEventListener('pointerleave', leave)
+    el.addEventListener('touchstart', touch, { passive: true })
+    el.addEventListener('touchmove', touch, { passive: true })
+    el.addEventListener('touchend', touchEnd)
+    el.addEventListener('touchcancel', touchEnd)
     const io = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting))
     io.observe(el)
     return () => {
       el.removeEventListener('pointermove', move)
       el.removeEventListener('pointerleave', leave)
+      el.removeEventListener('touchstart', touch)
+      el.removeEventListener('touchmove', touch)
+      el.removeEventListener('touchend', touchEnd)
+      el.removeEventListener('touchcancel', touchEnd)
       io.disconnect()
     }
   }, [container])
