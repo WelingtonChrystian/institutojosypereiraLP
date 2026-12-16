@@ -607,5 +607,3 @@ h1, h2, h3, h4, p { margin: 0; }
     rgb(29 76 73 / 0.78);
 }
 .section--video .number__label { color: var(--cream); }
-.footer__credit { max-width: var(--max); margin: 16px auto 0; font-size: 12px; color: var(--cream-60); }
-.footer__credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

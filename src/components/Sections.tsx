@@ -304,10 +304,6 @@ export function Final() {
             <li><a href={whatsappLink()} target="_blank" rel="noopener">WhatsApp</a></li>
           </ul>
         </div>
-        <p className="footer__credit">
-          Ícones de <a href="https://www.flaticon.com/br/icones-gratis/massagem" target="_blank" rel="noopener" title="massagem ícones">massagem</a> e{' '}
-          <a href="https://www.flaticon.com/br/icones-gratis/inteligencia-emocional" target="_blank" rel="noopener" title="inteligencia emocional ícones">inteligência emocional</a> criados por Magnific - Flaticon
-        </p>
       </div>
     </footer>
   )
