@@ -187,9 +187,10 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero__shade {
   position: absolute; inset: 0; pointer-events: none;
   background:
-    linear-gradient(180deg, rgb(0 127 118 / 0.6) 0%, rgb(0 127 118 / 0) 28%),
-    linear-gradient(90deg, rgb(0 127 118 / 0.55) 0%, rgb(0 127 118 / 0) 60%),
-    linear-gradient(0deg, rgb(0 127 118 / 0.95) 0%, rgb(0 127 118 / 0.7) 40%, rgb(0 127 118 / 0.15) 72%, rgb(0 127 118 / 0) 85%);
+    linear-gradient(180deg, rgb(0 127 118 / 0.45) 0%, rgb(0 127 118 / 0) 22%),
+    linear-gradient(90deg, rgb(0 127 118 / 0.4) 0%, rgb(0 127 118 / 0) 38%),
+    linear-gradient(270deg, rgb(0 127 118 / 0.5) 0%, rgb(0 127 118 / 0) 46%),
+    linear-gradient(0deg, rgb(0 127 118 / 0.92) 0%, rgb(0 127 118 / 0.6) 26%, rgb(0 127 118 / 0.18) 46%, rgb(0 127 118 / 0) 58%);
 }
 .hero__content {
   position: relative; z-index: 2;
@@ -204,7 +205,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero__aside { max-width: 380px; display: grid; gap: 20px; justify-items: start; }
 .hero__lead { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.35; color: var(--cream-80); letter-spacing: 0; }
 .hero__wordmark {
-  width: clamp(200px, 33vw, 470px);
+  width: clamp(190px, 24vw, 380px);
   height: auto;
   display: block;
   color: var(--cream);
@@ -222,8 +223,10 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero__ticks i:nth-child(6) { width: 26px; }
 @media (min-width: 810px) { .hero__aside { margin-right: 44px; } }
 @media (max-width: 809.98px) {
-  .hero__media { bottom: auto; height: 58%; }
-  .hero__shade { background: linear-gradient(180deg, rgb(0 127 118 / 0.55) 0%, rgb(0 127 118 / 0) 22%, rgb(0 127 118 / 0) 34%, rgb(0 127 118 / 0.9) 52%, var(--teal-900) 60%); }
+  /* Foto inteira (recorte 1120x900), sem zoom: a altura da foto acompanha a largura da tela */
+  .hero { height: auto; min-height: 100svh; padding-top: calc(100vw * 0.8036 - 36px); }
+  .hero__media { bottom: auto; height: auto; aspect-ratio: 1120 / 900; }
+  .hero__shade { background: linear-gradient(180deg, rgb(0 127 118 / 0.5) 0%, rgb(0 127 118 / 0) 14%), linear-gradient(0deg, transparent 0, transparent 0), linear-gradient(180deg, transparent calc(100vw * 0.8036 - 110px), var(--teal-900) calc(100vw * 0.8036 + 10px)); }
   .hero__badge { display: none; }
   .hero__aside { max-width: none; }
 }
