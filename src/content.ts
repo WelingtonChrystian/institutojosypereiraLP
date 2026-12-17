@@ -10,16 +10,16 @@ export const nav = [
 export const hero = {
   eyebrow: 'Instituto Josy Pereira',
   title: 'O método que te ensina a faturar mais de R$ 10 mil por mês com a massoterapia.',
-  lead: 'Validado em mais de 11 países, o Método Detox Corpo e Mente vai além da técnica: une inteligência emocional e posicionamento profissional para você deixar de ser uma massoterapeuta comum e se tornar uma profissional valorizada, reconhecida e bem remunerada.',
+  lead: 'Validado em mais de 11 países, o Método Josy Pereira Detox Corpo e Mente vai além da técnica: une inteligência emocional e posicionamento profissional para você deixar de ser uma massoterapeuta comum e se tornar uma profissional valorizada, reconhecida e bem remunerada.',
   cta: 'Quero conhecer o curso',
   wordmark: 'Josy Pereira',
-  badge: ['Método D.C.M.', '19 anos de experiência'],
+  badge: ['Método Josy Pereira Detox Corpo e Mente', '19 anos de experiência'],
 }
 
 export const paraQuem = {
   tag: 'Para quem é',
   title: 'Você já tem uma boa técnica. Mas é bem remunerada por ela?',
-  lead: 'O Método Detox Corpo e Mente é para você, massoterapeuta que já atende, já tem clientes, mas sente que trabalha muito e não recebe o equivalente à qualidade do seu trabalho.',
+  lead: 'O Método Josy Pereira Detox Corpo e Mente é para você, massoterapeuta que já atende, já tem clientes, mas sente que trabalha muito e não recebe o equivalente à qualidade do seu trabalho.',
   cards: [
     {
       title: 'Você atende, atende, atende e o seu faturamento não aumenta.',
@@ -46,7 +46,7 @@ export const numeros = {
   title: 'Um método reconhecido internacionalmente.',
   background: { src: '/video/fundo-massagem.mp4', poster: '/img/poster-fundo-massagem.jpg' },
   items: [
-    { value: '11', suffix: '+', unit: 'países', label: 'Com profissionais aplicando o Método Detox Corpo e Mente.' },
+    { value: '11', suffix: '+', unit: 'países', label: 'Com profissionais aplicando o Método Josy Pereira Detox Corpo e Mente.' },
     { value: '19', unit: 'anos', label: 'De experiência profissional na massoterapia.' },
     { value: '0', prefix: 'R$ ', unit: 'adicionais', label: 'Para participar das turmas presenciais disponibilizadas pelo Instituto, conforme disponibilidade de vagas.' },
   ],
@@ -80,14 +80,14 @@ export const imagine = {
 
 export const pilares = {
   tag: 'O curso',
-  title: 'O que você vai aprender no Método Detox Corpo e Mente?',
+  title: 'O que você vai aprender no Método Josy Pereira Detox Corpo e Mente?',
   lead: 'Uma formação que vai além da massagem e prepara você para um novo nível profissional.',
   items: [
     {
       n: '01',
       title: 'Formação online e presencial',
       paragraphs: [
-        'Aprenda no seu ritmo, de onde estiver, com acesso às aulas gravadas do Método Detox Corpo e Mente.',
+        'Aprenda no seu ritmo, de onde estiver, com acesso às aulas gravadas do Método Josy Pereira Detox Corpo e Mente.',
         'Além disso, você poderá participar das turmas presenciais disponibilizadas pelo Instituto, sem custo adicional, conforme disponibilidade de vagas.',
       ],
     },
@@ -115,7 +115,7 @@ export const pilares = {
 export const resultados = {
   tag: 'Resultados',
   title: 'Profissionais que transformaram o valor dos seus atendimentos.',
-  lead: 'Conheça os resultados de quem já aplica o Método Detox Corpo e Mente.',
+  lead: 'Conheça os resultados de quem já aplica o Método Josy Pereira Detox Corpo e Mente.',
   items: [
     { before: 'R$ 45', after: 'R$ 140', label: 'por sessão' },
     { before: 'R$ 50', after: 'R$ 180', label: 'por sessão' },
@@ -133,7 +133,7 @@ export const quemSou = {
   tag: 'Quem sou eu',
   title: 'Prazer, eu sou Josy Pereira.',
   paragraphs: [
-    'Sou massoterapeuta há 19 anos, fundadora do Instituto Josy Pereira e criadora do Método Detox Corpo e Mente.',
+    'Sou massoterapeuta há 19 anos, fundadora do Instituto Josy Pereira e criadora do Método Josy Pereira Detox Corpo e Mente.',
     'Ao longo da minha trajetória profissional, desenvolvi uma metodologia que vai além da técnica tradicional da massoterapia, integrando o cuidado com o corpo, a inteligência emocional e a valorização profissional.',
     'Hoje, meu método está presente em mais de 11 países e tem como propósito formar massoterapeutas diferenciadas, preparadas para entregar atendimentos de excelência e serem bem remuneradas por isso.',
     'Quero ensinar você a construir uma carreira reconhecida, valorizada e financeiramente próspera através da massoterapia.',
@@ -188,7 +188,7 @@ export const faq = {
 export const ctaFinal = {
   ticker: ['Método validado em mais de 11 países', 'Curso online', 'Técnica exclusiva', 'Inteligência emocional', 'Garantia de 7 dias'],
   title: 'Você não precisa aumentar o número de atendimentos. Precisa aumentar o valor de cada um deles.',
-  lead: 'Conheça o Método Detox Corpo e Mente e descubra como transformar sua técnica em uma carreira mais valorizada, reconhecida e lucrativa.',
-  cta: 'Quero conhecer o Método Detox Corpo e Mente',
-  footer: 'Instituto Josy Pereira | Método D.C.M.',
+  lead: 'Conheça o Método Josy Pereira Detox Corpo e Mente e descubra como transformar sua técnica em uma carreira mais valorizada, reconhecida e lucrativa.',
+  cta: 'Quero conhecer o Método Josy Pereira Detox Corpo e Mente',
+  footer: 'Instituto Josy Pereira | Método Josy Pereira Detox Corpo e Mente',
 }
