@@ -140,6 +140,7 @@ export const quemSou = {
   ],
   photo: { src: '/img/josy.webp', alt: 'Josy Pereira, massoterapeuta e fundadora do Instituto Josy Pereira' },
   video: { src: '/video/josy-valor.mp4', poster: '/img/poster-josy-valor.jpg', label: 'Josy fala sobre valor percebido' },
+  videoCaption: 'Assista: por que valor percebido muda o preço da sua sessão',
 }
 
 export const garantia = {

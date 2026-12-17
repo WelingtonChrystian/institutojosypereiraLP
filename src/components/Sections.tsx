@@ -3,6 +3,7 @@ import { INSTAGRAM_URL, YOUTUBE_URL, whatsappLink } from '../config'
 import { AmbientVideo } from './AmbientVideo'
 import { BackgroundVideo } from './BackgroundVideo'
 import { ArrowIcon, CapIcon, ClockIcon, MassageIcon, MindHeartIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
+import { FlipVideoCard } from './FlipVideoCard'
 import { TestimonialCarousel } from './TestimonialCarousel'
 import { Ticker } from './Ticker'
 import { VideoCard } from './VideoCard'
@@ -199,18 +200,12 @@ export function QuemSou() {
   return (
     <section className="section section--cream" id="quem-sou" aria-labelledby="quem-sou-title">
       <div className="container about">
-        <figure className="about__photo" data-fade>
-          <img src={quemSou.photo.src} alt={quemSou.photo.alt} loading="lazy" decoding="async" width={576} height={720} />
-        </figure>
+        <FlipVideoCard photo={quemSou.photo} video={quemSou.video} caption={quemSou.videoCaption} />
         <div className="about__text">
           <h2 className="h2" id="quem-sou-title" data-split>{quemSou.title}</h2>
           {quemSou.paragraphs.map((p) => (
             <p key={p} data-rise="20">{p}</p>
           ))}
-          <div className="about__video" data-rise="20">
-            <VideoCard {...quemSou.video} />
-            <p>Assista: por que valor percebido muda o preço da sua sessão</p>
-          </div>
         </div>
       </div>
     </section>
