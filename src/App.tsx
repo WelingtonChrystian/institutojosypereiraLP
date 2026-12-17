@@ -24,6 +24,7 @@ export default function App() {
       const q = gsap.utils.selector(root)
       const nav = q('[data-nav]')[0] as HTMLElement
       const float = q('[data-whats-float]')[0] as HTMLElement
+      const lightSections = q('.section--cream') as HTMLElement[]
 
       // Navbar: some ao rolar para baixo, volta ao rolar para cima; fica sólida depois do topo
       ScrollTrigger.create({
@@ -34,6 +35,14 @@ export default function App() {
           nav.classList.toggle('is-solid', y > 220)
           nav.classList.toggle('is-hidden', self.direction === 1 && y > 400)
           float.classList.toggle('is-visible', y > window.innerHeight * 0.6)
+          // Botão flutuante: sálvia quando o centro dele está sobre uma seção creme claro
+          const fr = float.getBoundingClientRect()
+          const cy = fr.top + fr.height / 2
+          const onLight = lightSections.some((sec) => {
+            const r = sec.getBoundingClientRect()
+            return r.top <= cy && r.bottom >= cy
+          })
+          float.classList.toggle('is-on-light', onLight)
         },
       })
 

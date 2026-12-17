@@ -136,8 +136,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: translateY(0) scale(0.98); }
 .btn svg { width: 20px; height: 20px; flex: none; }
-.btn--whats { background: var(--turquoise); color: var(--ink); }
-.btn--whats:hover { background: var(--sage-light); }
+.btn--whats { background: var(--cream-bg); color: var(--ink); }
+.btn--whats:hover { background: var(--cream); }
 .btn--dark { background: var(--ink); color: var(--cream); }
 .btn--dark:hover { background: #000; }
 .btn--cream { background: var(--cream); color: var(--teal-800); }
@@ -469,14 +469,16 @@ h1, h2, h3, h4, p { margin: 0; }
   position: fixed; right: 20px; bottom: 20px; z-index: 50;
   width: 60px; height: 60px; border-radius: 50%;
   display: grid; place-items: center;
-  background: var(--turquoise); color: var(--ink);
+  background: var(--cream-bg); color: var(--ink);
   box-shadow: 0 12px 30px -8px rgb(0 0 0 / 0.45);
-  transition: transform 0.5s cubic-bezier(0.44, 0, 0.13, 0.96), opacity 0.4s;
+  transition: transform 0.5s cubic-bezier(0.44, 0, 0.13, 0.96), opacity 0.4s, background-color 0.35s ease;
   transform: translateY(120%); opacity: 0;
 }
 .whats-float.is-visible { transform: translateY(0); opacity: 1; }
 .whats-float:hover { transform: translateY(-3px) scale(1.04); }
 .whats-float svg { width: 30px; height: 30px; }
+/* Sobre as seções creme claro, o botão vira sálvia para não sumir no fundo */
+.whats-float.is-on-light { background: var(--turquoise); }
 
 /* Palavras do SplitText não podem quebrar no meio */
 [data-split] .word { display: inline-block; }
