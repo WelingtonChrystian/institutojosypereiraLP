@@ -226,7 +226,7 @@ export function Garantia() {
             <defs>
               <path id="seal-path" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0" />
             </defs>
-            <text fill="#fcf8ef" fontSize="13" fontWeight="600" textLength="505" lengthAdjust="spacing">
+            <text fill="#FFFCF6" fontSize="13" fontWeight="600" textLength="505" lengthAdjust="spacing">
               <textPath href="#seal-path">GARANTIA DE 7 DIAS · SEU DINHEIRO DE VOLTA ·</textPath>
             </text>
           </svg>
