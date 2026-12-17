@@ -1,8 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import '@fontsource-variable/inter/opsz.css'
-import '@fontsource/instrument-serif/latin-400.css'
-import '@fontsource/instrument-serif/latin-400-italic.css'
+import '@fontsource/roboto-condensed/latin-300.css'
+import '@fontsource/roboto-condensed/latin-400.css'
+import '@fontsource/roboto-condensed/latin-500.css'
+import '@fontsource/roboto-condensed/latin-600.css'
 import './styles.css'
 import App from './App'
 

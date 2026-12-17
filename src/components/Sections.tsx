@@ -4,6 +4,7 @@ import { AmbientVideo } from './AmbientVideo'
 import { BackgroundVideo } from './BackgroundVideo'
 import { ArrowIcon, CapIcon, ClockIcon, MassageIcon, MindHeartIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
 import { FlipVideoCard } from './FlipVideoCard'
+import { Logo } from './Logo'
 import { TestimonialCarousel } from './TestimonialCarousel'
 import { Ticker } from './Ticker'
 import { VideoCard } from './VideoCard'
@@ -13,7 +14,7 @@ export function Nav() {
     <header className="nav" data-nav>
       <div className="nav__inner">
         <a className="nav__brand" href="#topo" aria-label="Instituto Josy Pereira, voltar ao topo">
-          <strong>Josy Pereira</strong>
+          <Logo className="nav__logo" />
           <span>Instituto</span>
         </a>
         <nav aria-label="Seções da página">

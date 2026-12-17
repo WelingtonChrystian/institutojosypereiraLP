@@ -6,6 +6,7 @@ import { CustomEase } from 'gsap/CustomEase'
 import { useGSAP } from '@gsap/react'
 import Lenis from 'lenis'
 import { Hero } from './components/Hero'
+import { Logo } from './components/Logo'
 import { Faq, Final, Garantia, Imagine, Nav, Numeros, ParaQuem, Pilares, QuemSou, Resultados, WhatsFloat } from './components/Sections'
 
 gsap.registerPlugin(ScrollTrigger, SplitText, CustomEase, useGSAP)
@@ -170,7 +171,7 @@ export default function App() {
     <div ref={root}>
       <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
       <div className="preloader" data-preloader aria-hidden="true">
-        <p>Instituto Josy Pereira</p>
+        <Logo className="preloader__logo" />
       </div>
       <Nav />
       <main id="conteudo">

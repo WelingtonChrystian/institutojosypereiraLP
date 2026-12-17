@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { hero } from '../content'
 import { whatsappLink } from '../config'
 import { WhatsIcon } from './Icons'
+import { Logo } from './Logo'
 
 const LiquidCanvas = lazy(() => import('./LiquidCanvas'))
 
@@ -79,7 +80,7 @@ export function Hero() {
             </a>
           </div>
         </div>
-        <p className="hero__wordmark" data-hero="wordmark" aria-hidden="true">{hero.wordmark}</p>
+        <Logo className="hero__wordmark" />
       </div>
     </section>
   )
