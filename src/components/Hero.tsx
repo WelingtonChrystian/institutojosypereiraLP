@@ -43,9 +43,9 @@ export function Hero() {
     <section className="hero" ref={ref} id="topo" aria-labelledby="hero-title">
       <div className="hero__media" data-hero="media">
         <picture>
-          <source media="(max-width: 809.98px)" srcSet="/img/hero-mobile.webp" />
+          <source media="(max-width: 809.98px)" srcSet="/img/hero-massagem-mobile.webp" />
           <img
-          src="/img/hero.webp"
+          src="/img/hero-massagem.webp"
           alt="Cliente relaxada durante a Massagem Detox Corpo e Mente, com toalha sobre os olhos e as mãos da terapeuta nos ombros"
           fetchPriority="high"
           decoding="async"
@@ -55,7 +55,7 @@ export function Hero() {
         </picture>
         {liquid && (
           <Suspense fallback={null}>
-            <LiquidCanvas src={window.matchMedia('(max-width: 809.98px)').matches ? '/img/hero-mobile.webp' : '/img/hero.webp'} container={ref} />
+            <LiquidCanvas src={window.matchMedia('(max-width: 809.98px)').matches ? '/img/hero-massagem-mobile.webp' : '/img/hero-massagem.webp'} container={ref} />
           </Suspense>
         )}
       </div>
