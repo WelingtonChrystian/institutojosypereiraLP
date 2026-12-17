@@ -67,13 +67,13 @@ export const imagine = {
     place: 'Dubai',
   },
   gallery: [
-    { src: '/img/galeria-1.webp', alt: 'Cliente relaxada durante a Massagem Detox Corpo e Mente, com toalha sobre os olhos' },
-    { src: '/img/galeria-2.webp', alt: 'Josy aplicando a técnica nos pés de uma cliente' },
+    { src: '/img/galeria-10.webp', alt: 'Óleos essenciais, creme e toalha bordada com a marca Josy' },
+    { src: '/img/galeria-11.webp', alt: 'Josy sorrindo ao lado da maca preparada com os produtos da marca' },
     { src: '/img/galeria-3.webp', alt: 'Josy explicando o método na sala de atendimento' },
     { src: '/img/galeria-4.webp', alt: 'Josy na porta do espaço de atendimento com a marca Josy' },
-    { src: '/img/galeria-5.webp', alt: 'Josy no corredor do espaço de atendimento' },
+    { src: '/img/galeria-12.webp', alt: 'Frasco de óleo essencial Mix Detox da marca Josy sobre a areia' },
     { src: '/img/galeria-7.webp', alt: 'Retrato de Josy Pereira' },
-    { src: '/img/galeria-8.webp', alt: 'Josy de uniforme durante um atendimento' },
+    { src: '/video/josy-aula.mp4', poster: '/img/poster-josy-aula.jpg', alt: 'Josy ensinando a técnica em uma cliente', video: true },
     { src: '/img/galeria-9.webp', alt: 'Josy na sala de atendimento' },
   ],
 }
@@ -125,7 +125,7 @@ export const resultados = {
   depoimentos: [
     { src: '/video/depoimento-1.mp4', poster: '/img/poster-depoimento-1.jpg', label: 'Aluna conta o que mudou na agenda e nos resultados' },
     { src: '/video/depoimento-2.mp4', poster: '/img/poster-depoimento-2.jpg', label: 'Aluna fala sobre o novo valor da sessão' },
-    { src: '/video/depoimento-3.mp4', poster: '/img/poster-depoimento-3.jpg', label: 'Aluno conta como aumentou o valor do atendimento' },
+    { src: '/video/depoimento-4.mp4', poster: '/img/poster-depoimento-4.jpg', label: 'Depoimento em vídeo' },
   ],
 }
 

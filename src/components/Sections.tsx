@@ -113,11 +113,15 @@ export function Imagine() {
           {cols.map((col, c) => (
             <div className="imagine__col" key={c} data-imagine-col={c}>
               {c === 1 && <AmbientVideo {...imagine.video} className="imagine__video" />}
-              {col.map((photo) => (
-                <figure className="photo-card" key={photo.src}>
-                  <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" width={720} height={720} />
-                </figure>
-              ))}
+              {col.map((photo) =>
+                'video' in photo ? (
+                  <AmbientVideo key={photo.src} src={photo.src} poster={photo.poster ?? ''} label={photo.alt} className="imagine__tile-video" />
+                ) : (
+                  <figure className="photo-card" key={photo.src}>
+                    <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" width={720} height={720} />
+                  </figure>
+                ),
+              )}
             </div>
           ))}
         </div>
