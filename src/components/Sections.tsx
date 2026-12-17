@@ -2,7 +2,9 @@ import { ctaFinal, faq, garantia, imagine, nav, numeros, paraQuem, pilares, quem
 import { INSTAGRAM_URL, YOUTUBE_URL, whatsappLink } from '../config'
 import { AmbientVideo } from './AmbientVideo'
 import { BackgroundVideo } from './BackgroundVideo'
-import { ArrowIcon, CapIcon, ClockIcon, MassageIcon, MindHeartIcon, PlusIcon, StarIcon, TagIcon, WaveIcon, WhatsIcon } from './Icons'
+import { ArrowIcon, PlusIcon, WhatsIcon } from './Icons'
+import { CoinIcon, DiamondIcon, DropIcon, HourglassIcon, LeafIcon, OilHandsIcon, ScreenPlayIcon } from './BrandIcons'
+import { Seal } from './Seal'
 import { FlipVideoCard } from './FlipVideoCard'
 import { Logo } from './Logo'
 import { TestimonialCarousel } from './TestimonialCarousel'
@@ -32,8 +34,8 @@ export function Nav() {
   )
 }
 
-const cardIcons = [ClockIcon, WaveIcon, StarIcon, TagIcon]
-const pillarIcons = [CapIcon, MassageIcon, MindHeartIcon]
+const cardIcons = [HourglassIcon, DropIcon, DiamondIcon, CoinIcon]
+const pillarIcons = [ScreenPlayIcon, OilHandsIcon, LeafIcon]
 
 export function ParaQuem() {
   return (
@@ -285,6 +287,7 @@ export function Final() {
       <Ticker items={ctaFinal.ticker} className="ticker--band" duration={35} />
       <div className="final__cta">
         <div className="grain" aria-hidden="true" />
+        <Seal className="final__seal" />
         <h2 className="h2 final__title" data-split>{ctaFinal.title}</h2>
         <p className="lead final__lead" data-rise="20">{ctaFinal.lead}</p>
         <a className="btn btn--whats" href={whatsappLink()} target="_blank" rel="noopener" data-rise="20">
