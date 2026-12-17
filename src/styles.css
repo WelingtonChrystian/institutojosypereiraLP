@@ -412,12 +412,13 @@ h1, h2, h3, h4, p { margin: 0; }
   background: var(--teal-800);
 }
 .flip__front img { width: 100%; height: 100%; object-fit: cover; }
+.flip__front { box-shadow: 0 24px 50px -28px rgb(7 89 79 / 0.45); }
 .flip__play {
   position: absolute; inset: 0; border: 0; padding: 0; cursor: pointer;
   display: grid; place-items: center;
-  background: radial-gradient(circle at 50% 50%, rgb(4 58 52 / 0.28), rgb(4 58 52 / 0) 60%);
+  background: none;
 }
-.flip__play .video-card__btn { width: 76px; height: 76px; box-shadow: 0 14px 34px -10px rgb(0 0 0 / 0.5); }
+.flip__play .video-card__btn { width: 76px; height: 76px; background: var(--teal-800); color: var(--cream); box-shadow: 0 14px 34px -10px rgb(4 58 52 / 0.6); }
 .flip__play .video-card__btn svg { width: 26px; height: 26px; }
 .flip__play:hover .video-card__btn { transform: scale(1.08); }
 .flip__back { transform: rotateY(180deg); background: var(--teal-900); }

@@ -138,7 +138,7 @@ export const quemSou = {
     'Hoje, meu método está presente em mais de 11 países e tem como propósito formar massoterapeutas diferenciadas, preparadas para entregar atendimentos de excelência e serem bem remuneradas por isso.',
     'Quero ensinar você a construir uma carreira reconhecida, valorizada e financeiramente próspera através da massoterapia.',
   ],
-  photo: { src: '/img/josy.webp', alt: 'Josy Pereira, massoterapeuta e fundadora do Instituto Josy Pereira' },
+  photo: { src: '/img/josy-retrato.webp', alt: 'Josy Pereira, massoterapeuta e fundadora do Instituto Josy Pereira' },
   video: { src: '/video/josy-valor.mp4', poster: '/img/poster-josy-valor.jpg', label: 'Josy fala sobre valor percebido' },
   videoCaption: 'Assista: por que valor percebido muda o preço da sua sessão',
 }
