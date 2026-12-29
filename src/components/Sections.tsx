@@ -305,6 +305,8 @@ export function Final() {
             <li><a href={INSTAGRAM_URL} target="_blank" rel="noopener">Instagram</a></li>
             <li><a href={YOUTUBE_URL} target="_blank" rel="noopener">YouTube</a></li>
             <li><a href={whatsappLink()} target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="/termos-de-uso">Termos de Uso</a></li>
+            <li><a href="/politica-de-privacidade">Privacidade</a></li>
           </ul>
         </div>
       </div>
